@@ -16,7 +16,7 @@ A one or multi-tiered layer of digital constructs that can exist as many composi
 
 **Digital Transformation** - is the novel use of digital technology to solve traditional problems. These digital solutions enable inherently new types of innovation and creativity, rather than simply enhance and support traditional methods. [[source](https://en.wikipedia.org/wiki/Digital_transformation)]
 
-**Industry 4.0** : term for current trend of automation and data exchange in manufacturing technologies. It includes cyber-physical systems (CPS), the Internet of things (IoT), cloud computing and cognitive computing. Industry 4.0 is commonly referred to as the fourth industrial revolution. [source]
+**Industry 4.0** : term for current trend of automation and data exchange in manufacturing technologies. It includes cyber-physical systems (CPS), the Internet of things (IoT), cloud computing and cognitive computing. Industry 4.0 is commonly referred to as the fourth industrial revolution. [[source](https://en.wikipedia.org/wiki/Industry_4.0)]
 
 **Reality**- In the instance of ARcloud reality is defined as objects that have physical substance and existence in the world
 
