@@ -26,23 +26,23 @@ A one or multi-tiered layer of digital constructs that can exist as many composi
 
 **Spatial Map** - A data structure representing the physical structures contained in a real space and the spatial relationships between them. Usually in the form of a three-dimensional point cloud or a three-dimensional mesh. (as defined by OARC)
 
-**Semantic Network (Graph)**- a knowledge base that represents semantic relations between concepts in a network. This is often used as a form of knowledge representation. It is a directed or undirected graph consisting of vertices, which represent concepts, and edges, which represent semantic relations between concepts,[1] mapping or connecting semantic fields. [source]
+**Semantic Network (Graph)**- a knowledge base that represents semantic relations between concepts in a network. This is often used as a form of knowledge representation. It is a directed or undirected graph consisting of vertices, which represent concepts, and edges, which represent semantic relations between concepts,[1] mapping or connecting semantic fields. [[source](https://en.wikipedia.org/wiki/Semantic_network)]
 
-**Semantic Scene Understanding** - Scene understanding, in contrast to object recognition, attempts to analyze objects in context with respect to the 3D structure of the scene, its layout, and the spatial, functional, and semantic relationships between objects. [source]
+**Semantic Scene Understanding** - Scene understanding, in contrast to object recognition, attempts to analyze objects in context with respect to the 3D structure of the scene, its layout, and the spatial, functional, and semantic relationships between objects. [[source](https://ps.is.tue.mpg.de/research_fields/semantic-scene-understanding)]
 
 **Reality Mapping** - The process of combining Spatial Maps and Semantic Scene Understanding into an indexed data collection. See Reality Graph (as defined by OARC)
 
 **Reality Graph** - A graph data structure, in which the state and positions of objects and the geometric and semantic relationships between those objects located in reality are described. (as defined by OARC)
 
-**Cognitive Map** - is a type of mental representation which serves an individual to acquire, code, store, recall, and decode information about the relative locations and attributes of phenomena in their everyday or metaphorical spatial environment. [source]
+**Cognitive Map** - is a type of mental representation which serves an individual to acquire, code, store, recall, and decode information about the relative locations and attributes of phenomena in their everyday or metaphorical spatial environment. [[source](https://en.wikipedia.org/wiki/Cognitive_map)]
 
-**Spatial Analysis** - includes any of the formal techniques which study entities using their topological, geometric, or geographic properties. [source]
+**Spatial Analysis** - includes any of the formal techniques which study entities using their topological, geometric, or geographic properties. [[source](https://en.wikipedia.org/wiki/Spatial_analysis)]
 
 **Spatial Index** - lets define it :)
 
 **Visual Inertial Odometry (VIO)** - a method for determining a devices pose in a physical space using a combination of cameras and motion sensors.
 
-**Universal Scene Description** - is an efficient, scalable system for authoring, reading, and streaming time-sampled scene description for interchange between graphics applications. [source]
+**Universal Scene Description** - is an efficient, scalable system for authoring, reading, and streaming time-sampled scene description for interchange between graphics applications. [[source](http://graphics.pixar.com/usd/docs/index.html)]
 
 
 
@@ -51,7 +51,7 @@ Terms that are sometimes used synonymously when referring to AR Cloud
 2.	Cyberspace
 3.	Digital Reality/Reality
 4.	Digital Twin
-5.	Enabled Landscape
+5.	[Enabled Landscape](https://venturebeat.com/2018/06/19/the-enabled-landscape-is-the-future-of-augmented-reality/)
 6.	Internet of Places
 7.	Magicverse
 8.	Matrix 
@@ -66,12 +66,10 @@ Terms that are sometimes used synonymously when referring to AR Cloud
 17.	Web 3.0.
 
 C. Related Terminology That Describes Or Relates To Elements In The Cloud
-1.	Geo Spatial Pose: [ please define ]
-2.	Pose: [please define ]
-3.	Position: [please define]
+1.	Geo Spatial Pose: _[ please define ]_
+2.	Pose: _[please define ]_
+3.	Position: _[please define]_
 4.	State
-
-WG LEADS SHOULD ADD TERMS RELATED TO WG chapters before Sunday April 7 2019
 
 
 MISC TERMS: 
